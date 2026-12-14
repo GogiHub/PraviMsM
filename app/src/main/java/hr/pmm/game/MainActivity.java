@@ -247,7 +247,7 @@ public class MainActivity extends Activity {
             c.drawRect(0,0,390,790,p);
 
             label(c,"✦",32,51,31,0xff7bd6fa,true);
-            label(c,"BOROSOFT ARCADES",143,31,12,0xff8ecae7,false);
+            label(c,"BOROSOFT ARCADES | v1.1",143,31,12,0xff8ecae7,false);
             label(c,"PRAVI MAJSTOR S MORA",184,58,21,white,true);
 
             rect(c,330,13,45,46,12,0xff1b5276);
